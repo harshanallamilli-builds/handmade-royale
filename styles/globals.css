@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --cream:    #FDF8F0;
+  --espresso: #2C1810;
+  --gold:     #B8860B;
+  --terra:    #C4622D;
+  --warm:     #8C7B72;
+  --parch:    #FAF3E8;
+}
+
+html { scroll-behavior: smooth; }
+body { background: var(--cream); color: var(--espresso); min-height: 100vh; }
+
+.section-label {
+  font-size: 0.65rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--warm);
+}
+.divider {
+  width: 2.5rem;
+  height: 1.5px;
+  background: var(--gold);
+  margin: 0.5rem 0 1.5rem;
+}
+.scroll-hide::-webkit-scrollbar { display: none; }
+.scroll-hide { -ms-overflow-style: none; scrollbar-width: none; }
+
+@keyframes skeleton-pulse {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.4; }
+}
+.skeleton {
+  animation: skeleton-pulse 1.6s ease-in-out infinite;
+  background: rgba(140, 123, 114, 0.12);
+  border-radius: 12px;
+}
